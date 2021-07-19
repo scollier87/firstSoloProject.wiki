@@ -1,14 +1,23 @@
 # Features MVP
 
 # Spots
+  * Users will be able to add different spots.
+  * Users will be able to update different spots that they have added themselves.
 
 # Bookings
+  * Users will be able to book different spots.
+  * Users will be able to update different spots.
+  * Users will be able to delete different spots.
 
 # Reviews
+  * Users will be able to write reviews for different spots.
+  * Users will be able to update reviews for different spots.
 
 # Bonus: Spots search (by location & availability) & Google Maps on search
+  * Users will be able to search for different locations based on state.
 
 # Bonus: Messaging
+  * Users will be able to message other users who they will meet up with.
 
 # Bonus: User/host profiles
 
