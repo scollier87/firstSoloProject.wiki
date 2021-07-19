@@ -32,8 +32,8 @@
 | id | integer | not null |
 | spotId | integer | not null, FK |
 | userId | integer | not null, FK |
-| startDate | integer | not null |
-| endDate | integer | not null |
+| startDate | datetime | not null |
+| endDate | datetime | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
