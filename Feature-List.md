@@ -1,7 +1,7 @@
 # Features MVP
 
-# Spots
-  * Users will be able to add different spots.
+# Spots (Basketball Courts)
+  * Users will be able to create different spots.
   * Users will be able to update different spots that they have added themselves.
 
 # Bookings
@@ -11,7 +11,7 @@
 
 # Reviews
   * Users will be able to write reviews for different spots.
-  * Users will be able to update reviews for different spots.
+  * Users will be able to update their own reviews for different spots.
 
 # Bonus: Spots search (by location & availability) & Google Maps on search
   * Users will be able to search for different locations based on state.
