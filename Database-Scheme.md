@@ -51,10 +51,10 @@
 | city | string | not null, unique |
 | state | string | not null |
 | country | string | not null |
-| lat | integer | not null |
-| lng | integer | not null |
+| lat | decimal | not null |
+| lng | decimal | not null |
 | name | string | not null, unique |
-| price | integer | no null |
+| price | decimal | no null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
