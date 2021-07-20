@@ -49,7 +49,7 @@
 | id | integer | not null, PK |
 | userId | integer | not null, FK |
 | address | string | not null, unique |
-| city | string | not null, unique |
+| city | string | not null |
 | state | string | not null |
 | country | string | not null |
 | lat | decimal | not null |
