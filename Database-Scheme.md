@@ -54,7 +54,7 @@
 | lat | decimal | not null |
 | lng | decimal | not null |
 | name | string | not null, unique |
-| price | decimal | no null |
+| gameSize | string | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
