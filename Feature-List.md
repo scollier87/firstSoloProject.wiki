@@ -3,11 +3,12 @@
 # Spots (Basketball Courts)
   * Users will be able to create different spots.
   * Users will be able to update different spots that they have added themselves.
+  * Users will be able to delete different spots that they have added themselves.
 
 # Bookings
   * Users will be able to book different spots.
-  * Users will be able to update different spots.
-  * Users will be able to delete different spots.
+  * Users will be able to update different bookings.
+  * Users will be able to delete different bookings.
 
 # Reviews
   * Users will be able to write reviews for different spots.
